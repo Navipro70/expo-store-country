@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+*.tsbuildinfo
+.expo/
+.idea/
+.vscode/
+build/
+dist/
+android/build/
+android/.gradle/
+ios/build/
+ios/Pods/

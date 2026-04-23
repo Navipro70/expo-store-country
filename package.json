@@ -1,0 +1,45 @@
+{
+  "name": "expo-store-country",
+  "version": "1.0.0",
+  "description": "Expo module that returns the active App Store storefront or Play Store billing country as a lowercase ISO 3166-1 alpha-2 code.",
+  "main": "index.ts",
+  "types": "index.ts",
+  "license": "MIT",
+  "author": "Dmitry Matatov <dima.matatoff@yandex.ru>",
+  "homepage": "https://github.com/Navipro70/expo-store-country#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Navipro70/expo-store-country.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Navipro70/expo-store-country/issues"
+  },
+  "keywords": [
+    "expo",
+    "expo-modules",
+    "react-native",
+    "ios",
+    "android",
+    "storefront",
+    "country",
+    "iso-3166",
+    "app-store",
+    "play-store",
+    "billing",
+    "storekit",
+    "in-app-purchase"
+  ],
+  "files": [
+    "index.ts",
+    "expo-module.config.json",
+    "ios",
+    "android",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "expo": "*",
+    "expo-modules-core": "*",
+    "react-native": "*"
+  }
+}
