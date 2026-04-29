@@ -1,5 +1,27 @@
 # expo-store-country
 
+> ## ⚠️ Deprecated — renamed to [`expo-iap-utils`](https://github.com/Navipro70/expo-iap-utils)
+>
+> This package is no longer maintained. It has been renamed and superseded by **[`expo-iap-utils`](https://www.npmjs.com/package/expo-iap-utils)**, which contains the same `getStorefrontCountry()` function plus additional read-only StoreKit / Google Play Billing utilities (e.g. `getCustomerUserIdFromTransactions()`).
+>
+> ### Migrate
+>
+> ```sh
+> yarn remove expo-store-country
+> yarn add expo-iap-utils
+> ```
+>
+> ```diff
+> -import { getStorefrontCountry } from 'expo-store-country';
+> +import { getStorefrontCountry } from 'expo-iap-utils';
+> ```
+>
+> Then rebuild your native project (`expo prebuild --clean` if you use CNG).
+>
+> All future development happens in https://github.com/Navipro70/expo-iap-utils.
+
+---
+
 [![npm version](https://img.shields.io/npm/v/expo-store-country.svg)](https://www.npmjs.com/package/expo-store-country)
 [![license](https://img.shields.io/npm/l/expo-store-country.svg)](./LICENSE)
 
